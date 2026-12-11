@@ -1,2 +1,94 @@
-# signageprep-releases
-SignagePrep – download per gli utenti del Digital Signage RAVdA
+# SignagePrep – download
+
+**Preparazione media per il Digital Signage della Regione autonoma Valle d'Aosta (RAVdA)**
+**Préparation des médias pour le Digital Signage de la Région autonome Vallée d'Aoste**
+
+## ⬇️ Scarica l'ultima versione / Télécharger la dernière version
+
+👉 **[Ultima versione / Dernière version](https://github.com/PO-Ravda/signageprep-releases/releases/latest)**
+
+Nella pagina, scarica il file `SignagePrep-vX.Y.Z.zip` dalla sezione *Assets*.
+Sur la page, téléchargez le fichier `SignagePrep-vX.Y.Z.zip` dans la section *Assets*.
+
+---
+
+## 🇮🇹 Italiano
+
+SignagePrep prepara fotografie e video per la pubblicazione sugli schermi del
+Digital Signage: li riduce alla risoluzione corretta, li converte in formati
+sicuri per i player e li rinomina in modo uniforme.
+
+### Installazione
+
+Non serve installare nulla.
+
+1. Scarica lo zip dall'[ultima versione](https://github.com/PO-Ravda/signageprep-releases/releases/latest).
+2. Estrai la cartella `SignagePrep` dove preferisci (sul PC o su una cartella di rete).
+3. Avvia `SignagePrep.exe`.
+
+La cartella deve restare completa: `SignagePrep.exe` funziona solo insieme alle
+cartelle `lib` e `config`.
+
+Al primo avvio Windows potrebbe mostrare l'avviso *"Windows ha protetto il PC"*:
+in quel caso scegli *Ulteriori informazioni* → *Esegui comunque*, oppure
+rivolgiti all'assistenza informatica.
+
+### Uso
+
+1. Trascina nella finestra foto, video o intere cartelle.
+2. Scrivi il nome dei contenuti: diventerà parte del nome dei file
+   (es. `20261211-01_fiera_di_bard.jpg`).
+3. Scegli la cartella di destinazione e l'orientamento degli schermi
+   (orizzontale o verticale).
+4. Premi **Avvia**. Al termine un riepilogo indica i file creati, quelli
+   scartati e cosa fare per ciascuno.
+
+Formati accettati: JPG, PNG, BMP, TIFF, HEIC (iPhone), WebP, GIF statiche, AVIF;
+video MP4, MOV, MKV, AVI, WMV, MPG, TS/MTS, WebM, 3GP.
+I file RAW delle fotocamere vanno prima esportati in JPG con il proprio
+programma fotografico.
+
+---
+
+## 🇫🇷 Français
+
+SignagePrep prépare les photos et les vidéos destinées aux écrans du Digital
+Signage : il les réduit à la bonne résolution, les convertit dans des formats
+sûrs pour les lecteurs et les renomme de manière uniforme.
+
+### Installation
+
+Aucune installation n'est nécessaire.
+
+1. Téléchargez le zip de la [dernière version](https://github.com/PO-Ravda/signageprep-releases/releases/latest).
+2. Extrayez le dossier `SignagePrep` où vous voulez (sur le PC ou dans un dossier réseau).
+3. Lancez `SignagePrep.exe`.
+
+Le dossier doit rester complet : `SignagePrep.exe` fonctionne uniquement avec
+les dossiers `lib` et `config`.
+
+Au premier lancement, Windows peut afficher l'avertissement *« Windows a protégé
+votre ordinateur »* : choisissez alors *Informations complémentaires* →
+*Exécuter quand même*, ou contactez l'assistance informatique.
+
+### Utilisation
+
+1. Glissez dans la fenêtre des photos, des vidéos ou des dossiers entiers.
+2. Saisissez le nom des contenus : il fera partie du nom des fichiers
+   (ex. `20261211-01_foire_de_bard.jpg`).
+3. Choisissez le dossier de destination et l'orientation des écrans
+   (paysage ou portrait).
+4. Cliquez sur **Démarrer**. À la fin, un récapitulatif indique les fichiers
+   créés, ceux qui ont été écartés et que faire pour chacun.
+
+Formats acceptés : JPG, PNG, BMP, TIFF, HEIC (iPhone), WebP, GIF statiques, AVIF ;
+vidéos MP4, MOV, MKV, AVI, WMV, MPG, TS/MTS, WebM, 3GP.
+Les fichiers RAW des appareils photo doivent d'abord être exportés en JPG avec
+votre logiciel photo.
+
+---
+
+© Regione autonoma Valle d'Aosta. I componenti di terze parti inclusi sono
+distribuiti secondo le rispettive licenze (cartella `LICENZE-TERZE-PARTI`
+nello zip). / Les composants tiers inclus sont distribués selon leurs licences
+respectives (dossier `LICENZE-TERZE-PARTI` dans le zip).
