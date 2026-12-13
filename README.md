@@ -1,7 +1,7 @@
 # SignagePrep – download
 
-**Preparazione media per il Digital Signage della Regione autonoma Valle d'Aosta (RAVdA)**
-**Préparation des médias pour le Digital Signage de la Région autonome Vallée d'Aoste**
+**Preparazione di fotografie e video per il Digital Signage**
+**Préparation des photos et des vidéos pour le Digital Signage**
 
 ## ⬇️ Scarica l'ultima versione / Télécharger la dernière version
 
@@ -88,7 +88,8 @@ votre logiciel photo.
 
 ---
 
-© Regione autonoma Valle d'Aosta. I componenti di terze parti inclusi sono
+Progetto personale dell'autore. I componenti di terze parti inclusi sono
 distribuiti secondo le rispettive licenze (cartella `LICENZE-TERZE-PARTI`
-nello zip). / Les composants tiers inclus sont distribués selon leurs licences
-respectives (dossier `LICENZE-TERZE-PARTI` dans le zip).
+nello zip). / Projet personnel de l'auteur. Les composants tiers inclus sont
+distribués selon leurs licences respectives (dossier `LICENZE-TERZE-PARTI`
+dans le zip).
