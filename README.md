@@ -38,8 +38,9 @@ rivolgiti all'assistenza informatica.
 1. Trascina nella finestra foto, video o intere cartelle.
 2. Scrivi il nome dei contenuti: diventerà parte del nome dei file
    (es. `20261211-01_fiera_di_bard.jpg`).
-3. Scegli la cartella di destinazione e l'orientamento degli schermi
-   (orizzontale o verticale).
+3. Scegli la cartella di destinazione e se i contenuti sono orizzontali o
+   verticali. Risoluzione e orientamento dello schermo si cambiano da
+   **Impostazioni custom** (predefiniti: 4K, schermo orizzontale).
 4. Premi **Avvia**. Al termine un riepilogo indica i file creati, quelli
    scartati e cosa fare per ciascuno.
 
@@ -76,8 +77,9 @@ votre ordinateur »* : choisissez alors *Informations complémentaires* →
 1. Glissez dans la fenêtre des photos, des vidéos ou des dossiers entiers.
 2. Saisissez le nom des contenus : il fera partie du nom des fichiers
    (ex. `20261211-01_foire_de_bard.jpg`).
-3. Choisissez le dossier de destination et l'orientation des écrans
-   (paysage ou portrait).
+3. Choisissez le dossier de destination et si les contenus sont en paysage
+   ou en portrait. La résolution et l'orientation de l'écran se changent dans
+   **Paramètres personnalisés** (par défaut : 4K, écran paysage).
 4. Cliquez sur **Démarrer**. À la fin, un récapitulatif indique les fichiers
    créés, ceux qui ont été écartés et que faire pour chacun.
 
