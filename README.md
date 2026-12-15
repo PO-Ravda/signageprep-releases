@@ -37,12 +37,18 @@ rivolgiti all'assistenza informatica.
 
 1. Trascina nella finestra foto, video o intere cartelle.
 2. Scrivi il nome dei contenuti: diventerà parte del nome dei file
-   (es. `20261211-01_fiera_di_bard.jpg`).
+   (es. `20261211-fiera_di_bard-01.jpg`).
 3. Scegli la cartella di destinazione e se i contenuti sono orizzontali o
    verticali. Risoluzione e orientamento dello schermo si cambiano da
    **Impostazioni custom** (predefiniti: 4K, schermo orizzontale).
 4. Premi **Avvia**. Al termine un riepilogo indica i file creati, quelli
    scartati e cosa fare per ciascuno.
+
+Hai sbagliato risoluzione o orientamento dello schermo? Rifai l'elaborazione
+con le impostazioni corrette e scegli di continuare lo stesso lotto: dopo una
+conferma, i file da rifare vengono sostituiti dalle nuove versioni con lo
+stesso nome. Le versioni vecchie vanno nel Cestino di Windows (su una cartella
+di rete vengono invece eliminate definitivamente, e la conferma lo segnala).
 
 Formati accettati: JPG, PNG, BMP, TIFF, HEIC (iPhone), WebP, GIF statiche, AVIF;
 video MP4, MOV, MKV, AVI, WMV, MPG, TS/MTS, WebM, 3GP.
@@ -76,12 +82,19 @@ votre ordinateur »* : choisissez alors *Informations complémentaires* →
 
 1. Glissez dans la fenêtre des photos, des vidéos ou des dossiers entiers.
 2. Saisissez le nom des contenus : il fera partie du nom des fichiers
-   (ex. `20261211-01_foire_de_bard.jpg`).
+   (ex. `20261211-foire_de_bard-01.jpg`).
 3. Choisissez le dossier de destination et si les contenus sont en paysage
    ou en portrait. La résolution et l'orientation de l'écran se changent dans
    **Paramètres personnalisés** (par défaut : 4K, écran paysage).
 4. Cliquez sur **Démarrer**. À la fin, un récapitulatif indique les fichiers
    créés, ceux qui ont été écartés et que faire pour chacun.
+
+Vous vous êtes trompé de résolution ou d'orientation de l'écran ? Refaites le
+traitement avec les bons paramètres et choisissez de continuer le même lot :
+après confirmation, les fichiers à refaire sont remplacés par les nouvelles
+versions sous le même nom. Les anciennes versions vont dans la Corbeille de
+Windows (dans un dossier réseau, elles sont supprimées définitivement, et la
+confirmation le signale).
 
 Formats acceptés : JPG, PNG, BMP, TIFF, HEIC (iPhone), WebP, GIF statiques, AVIF ;
 vidéos MP4, MOV, MKV, AVI, WMV, MPG, TS/MTS, WebM, 3GP.
